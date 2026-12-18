@@ -1,2 +1,2 @@
-# Lookout-Archive
-a collection of games for all ages
+# Lookout Archive
+not for promotional use ..
