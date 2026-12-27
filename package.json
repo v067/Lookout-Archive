@@ -1,7 +1,7 @@
 {
   "name": "lookout-archive",
   "version": "0.1.0",
-  "description": "Teeny and classic games archive",
+  "description": "Teen-y and classic games archive except the games are not archived here they're in the aftermath (After the math class)",
   "main": "main.js",
   "scripts": { "start": "electron ." },
   "devDependencies": { "electron": "^33.0.0" }
